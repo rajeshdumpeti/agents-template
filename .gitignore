@@ -1,1 +1,26 @@
-__pycache__/venv/.env.DS_Store.idea/.vscode/__pycache__/*.pycartifacts/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+
+# Artifacts
+artifacts/
+!artifacts/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Cache & test
+.cache/
+pytest_cache/
+.mypy_cache/
